@@ -1,4 +1,4 @@
-# Hi, I'm Lý Nhân Đức 👋
+# Hi, I'm Ly Nhan Duc 👋
 
 **I’m a PHP/Laravel Developer with around one year of hands-on experience building web applications through academic and personal projects.**
 
