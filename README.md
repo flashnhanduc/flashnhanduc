@@ -51,16 +51,16 @@ This process helps me develop features step by step, identify problems earlier, 
 
 _All technologies below have been used in my academic and personal projects._
 
-- **PHP & Laravel** — MVC, Routing, Controllers, Models, Blade, Validation, Sessions, and Middleware
-- **RESTful APIs** — API routes, request validation, JSON responses, HTTP status codes, and Postman testing
-- **Eloquent ORM** — model relationships, query building, filtering, and pagination
-- **MySQL** — relational database design, primary keys, foreign keys, and table relationships
-- **Authentication & Authorization** — login, protected routes, admin middleware, and basic role checking
-- **Frontend Integration** — HTML, CSS, Bootstrap, MDBootstrap, JavaScript, and jQuery
-- **AJAX & UI Libraries** — AJAX, DataTables, SweetAlert, and Summernote
-- **File Management** — single and multiple image uploads, image previews, and Laravel Storage
-- **Development Tools** — Git, GitHub, Composer, Artisan, Laragon, XAMPP, Postman, and Visual Studio Code
-- **Environment Basics** — Docker, Ubuntu virtual machines, and command-line tools
+- **PHP & Laravel** : MVC, Routing, Controllers, Models, Blade, Validation, Sessions, and Middleware
+- **RESTful APIs** : API routes, request validation, JSON responses, HTTP status codes, and Postman testing
+- **Eloquent ORM** : Model relationships, query building, filtering, and pagination
+- **MySQL** : Relational database design, primary keys, foreign keys, and table relationships
+- **Authentication & Authorization** : Login, protected routes, admin middleware, and basic role checking
+- **Frontend Integration** : HTML, CSS, Bootstrap, MDBootstrap, JavaScript, and jQuery
+- **AJAX & UI Libraries** : AJAX, DataTables, SweetAlert, and Summernote
+- **File Management** : Single and multiple image uploads, image previews, and Laravel Storage
+- **Development Tools** : Git, GitHub, Composer, Artisan, Laragon, XAMPP, Postman, and Visual Studio Code
+- **Environment Basics** : Docker, Ubuntu virtual machines, and command-line tools
 
 ---
 
